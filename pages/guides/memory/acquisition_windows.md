@@ -67,14 +67,14 @@ paging, contain memory pages swapped from the main memory to disk. While the
 files cannot be analyzed on their own as memory images, they can be collected
 at the same time as the memory image to complement its analysis (with
 `MemProcFS` or `Volatility 3`). Refer to the
-[`pagefile.sys` and `swapfile.sys` note](../windows/pagefile.sys.md) for more
+[`pagefile.sys` and `swapfile.sys` note](../../windows/pagefile.sys.md) for more
 information on the files and their analysis.
 
 ### hiberfil.sys
 
 The `hiberfil.sys` file, linked to the hibernation, hybrid sleep, and
 `Fast Startup` features, can contain a full or partial snapshot of the memory
-of the system. Refer to the [`hiberfil.sys` note](../windows/hiberfil.sys.md)
+of the system. Refer to the [`hiberfil.sys` note](../../windows/hiberfil.sys.md)
 for more information on the file and its conversion to a raw memory image.
 
 `MemProcFS` natively supports `hiberfil.sys` files (from `Windows 10` and

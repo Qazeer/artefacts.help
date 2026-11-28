@@ -52,15 +52,15 @@ they must be collected from a disk image or using tools that access the raw
 volume (such as `FTK Imager` or `KAPE`). To complement the analysis of a
 memory image, the files should be collected at the same time (or very close in
 time) as the memory image (refer to the
-[Windows memory acquisition note](../memory/acquisition_windows.md)).
+[Windows memory acquisition note](../guides/memory/acquisition_windows.md)).
 
 ### Tool(s)
 
 As `pagefile.sys` and `swapfile.sys` only store unstructured / unordered
 memory pages, the files cannot be analyzed on their own using memory analysis
 tools such as `Volatility` or `MemProcFS`. Both
-[`MemProcFS`](../memory/analysis_memprocfs.md) and
-[`Volatility 3`](../memory/analysis_volatility.md) can however use the page
+[`MemProcFS`](../guides/memory/analysis_memprocfs.md) and
+[`Volatility 3`](../guides/memory/analysis_volatility.md) can however use the page
 files, if acquired at the same time (or very close in time) as the memory
 image, to complement the analysis of the memory image.
 

@@ -254,7 +254,7 @@ target-query -f audit <TARGET> | rdump <--csv | --json | --jsonlines>
 
 #### Vector and Vector4IR
 
-[`Vector`](github.com/vectordotdev/vector) and the
+[`Vector`](https://github.com/vectordotdev/vector) and the
 [`Vector4IR`'s auditd config]https://github.com/Qazeer/Vector4IR/blob/main/Parsers/Linux/Vector_Linux_auditd_audit_log.toml
 can be used to parse `audit` logs into `JSON` output. The hex-encoded fields,
 such as `PROCTITLE` or `USER_CMD` commands, will be decoded to clear-text.

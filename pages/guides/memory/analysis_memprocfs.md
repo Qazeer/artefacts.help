@@ -33,7 +33,7 @@ Windows, Linux, and macOS, but only analyzes Windows memory images.
 `MemProcFS` can also use the Windows page files (`pagefile.sys` and
 `swapfile.sys`), acquired at the same time as the memory image, to complement
 the analysis (refer to the
-[`pagefile.sys` and `swapfile.sys` note](../windows/pagefile.sys.md)).
+[`pagefile.sys` and `swapfile.sys` note](../../windows/pagefile.sys.md)).
 
 The `forensic` mode of `MemProcFS` performs a more thorough analysis of the
 memory image, producing timelines and CSV files (in
