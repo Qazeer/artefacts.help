@@ -23,6 +23,13 @@ SharePoint documents viewed, and websites browsed (using Internet Explorer /
 Microsoft Edge Legacy). The Activity history can be viewed in the Windows
 Timeline (Windows + Tab keys).
 
+The Windows Timeline was removed in `Windows 11`, but the `ActivitiesCache.db`
+file and activity history are still stored locally on the device ("Store my
+activity history on this device" setting). The option to send the activity
+history to Microsoft (for synchronization across devices) was deprecated with
+the January 2024 updates (`KB5034203` for `Windows 10` and `KB5034204` for
+`Windows 11`).
+
 The `ActivitiesCache.db` is a `SQLite` database that locally stores the
 activity for its associated user.
 
@@ -37,8 +44,9 @@ tables being of interest:
 
     - Data about various activities for different operation/activity types:
       - Program execution and opening of a file (5, `ExecuteOpen`)
-      - Copy-pasting from a program (`CopyPaste`)
-      - Application "in focus" (`InFocus`)
+      - Application "in focus" (6, `InFocus`)
+      - Clipboard content (10, `CloudClipboard`, detailed below)
+      - Copy-pasting from a program (16, `CopyPaste`, detailed below)
       - ...
 
     - The data available depends on the activity type:
