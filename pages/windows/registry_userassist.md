@@ -5,7 +5,7 @@ keywords: UserAssist, ROT13, Count, run counter, focus count, focus time
 tags:
   - windows_registry
   - windows_program_execution
-location: 'File: <SYSTEMDRIVE>:\Users\<USERNAME>\NTUSER.dat\n\nRegistry key:\nHKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\<GUID>\Count\n\nWindows XP:\n{75048700-EF1F-11D0-9888-006097DEACF9} (GUI program execution).\n\nStarting from Windows 7:\n{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA} (GUI program execution).\n{F4E57C4B-2036-45F0-A9AB-443BCFE33D9F} (shortcut execution).'
+location: 'File: <SYSTEMDRIVE>\Users\<USERNAME>\NTUSER.dat\n\nRegistry key:\nHKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\<GUID>\Count\n\nWindows XP:\n{75048700-EF1F-11D0-9888-006097DEACF9} (GUI program execution).\n\nStarting from Windows 7:\n{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA} (GUI program execution).\n{F4E57C4B-2036-45F0-A9AB-443BCFE33D9F} (shortcut execution).'
 last_updated: 2024-01-05
 sidebar: sidebar
 permalink: windows_registry_userassist.html

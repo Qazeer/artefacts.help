@@ -8,7 +8,7 @@ tags:
   - windows_remote_desktop
   - windows_remote_desktop_src
   - windows_misc
-location: '"bcache*.bmc" and "cache????.bin" files under the "Terminal Server Client\Cache" directory.\n\nWindows XP / Windows Server 2003:\n<SYSTEMDRIVE>:\Documents and Settings\<USERNAME>\Local Settings\Application Data\Microsoft\Terminal Server Client\Cache\*\n\nWindows 7 and later:\n<SYSTEMDRIVE>:\Users\<USERNAME>\AppData\Local\Microsoft\Terminal Server Client\Cache\*'
+location: '"bcache*.bmc" and "cache????.bin" files under the "Terminal Server Client\Cache" directory.\n\nWindows XP / Windows Server 2003:\n<SYSTEMDRIVE>\Documents and Settings\<USERNAME>\Local Settings\Application Data\Microsoft\Terminal Server Client\Cache\*\n\nWindows 7 and later:\n<SYSTEMDRIVE>\Users\<USERNAME>\AppData\Local\Microsoft\Terminal Server Client\Cache\*'
 last_updated: 2024-01-19
 sidebar: sidebar
 permalink: windows_rdp_bitmap_cache.html

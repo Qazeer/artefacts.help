@@ -7,7 +7,7 @@ tags:
   - windows_file_knowledge
   - windows_files_and_folders_access
   - windows_defense_evasion
-location: 'Log files, and notably "MPLog-YYMMDD-hhmmss.log", under:\n\n<SYSTEMDRIVE>:\ProgramData\Microsoft\Windows Defender\Support'
+location: 'Log files, and notably "MPLog-YYMMDD-hhmmss.log", under:\n\n<SYSTEMDRIVE>\ProgramData\Microsoft\Windows Defender\Support'
 last_updated: 2024-01-31
 sidebar: sidebar
 permalink: windows_defender_support_logs.html

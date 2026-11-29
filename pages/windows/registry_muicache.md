@@ -5,7 +5,7 @@ keywords: 'Multilanguage User Interface, MUI, MUICache, FriendlyAppName, FileDes
 tags:
   - windows_registry
   - windows_program_execution
-location: 'File:\n<SYSTEMDRIVE>:\Users\<USERNAME>\AppData\Local\Microsoft\Windows\UsrClass.dat\n\nRegistry keys:\nHKCU\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\MUICache\nHKCU\Local Settings\MuiCache'
+location: 'File:\n<SYSTEMDRIVE>\Users\<USERNAME>\AppData\Local\Microsoft\Windows\UsrClass.dat\n\nRegistry keys:\nHKCU\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\MUICache\nHKCU\Local Settings\MuiCache'
 last_updated: 2024-01-05
 sidebar: sidebar
 permalink: windows_registry_muicache.html

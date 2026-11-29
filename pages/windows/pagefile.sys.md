@@ -5,7 +5,7 @@ keywords: pagefile.sys, swapfile.sys, page file, paging file, swap, virtual memo
 tags:
   - memory
   - windows_misc
-location: 'pagefile.sys (default location, configurable):\n<SYSTEMDRIVE>:\pagefile.sys\n\nswapfile.sys:\n<SYSTEMDRIVE>:\swapfile.sys\n\nPage file(s) configuration:\nHKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PagingFiles'
+location: 'pagefile.sys (default location, configurable):\n<SYSTEMDRIVE>\pagefile.sys\n\nswapfile.sys:\n<SYSTEMDRIVE>\swapfile.sys\n\nPage file(s) configuration:\nHKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PagingFiles'
 last_updated: 2026-11-25
 sidebar: sidebar
 permalink: windows_pagefilesys.html

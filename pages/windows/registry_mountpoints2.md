@@ -8,7 +8,7 @@ tags:
   - windows_lateral_movement
   - windows_lateral_movement_src
   - windows_usb_activity
-location: 'File:\n<SYSTEMDRIVE>:\Users\<USERNAME>\NTUSER.dat.\n\nRegistry key:\nHKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2'
+location: 'File:\n<SYSTEMDRIVE>\Users\<USERNAME>\NTUSER.dat.\n\nRegistry key:\nHKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2'
 last_updated: 2024-01-10
 sidebar: sidebar
 permalink: windows_registry_mountpoints2.html

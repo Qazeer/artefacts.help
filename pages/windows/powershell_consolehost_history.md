@@ -5,7 +5,7 @@ keywords: PowerShell, ConsoleHost_history, PSReadline
 tags:
   - windows_program_execution
   - windows_powershell_activity
-location: 'By default:\n\n<APPDATA>\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt\n\ni.e.\n<SYSTEMDRIVE>:\Users\<USERNAME>\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt.'
+location: 'By default:\n\n<APPDATA>\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt\n\ni.e.\n<SYSTEMDRIVE>\Users\<USERNAME>\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt.'
 last_updated: 2024-01-06
 sidebar: sidebar
 permalink: windows_powershell_consolehost_history.html

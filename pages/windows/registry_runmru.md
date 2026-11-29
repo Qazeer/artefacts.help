@@ -6,7 +6,7 @@ tags:
   - windows_registry
   - windows_program_execution
   - windows_files_and_folders_access
-location: 'File: <SYSTEMDRIVE>:\Users\<USERNAME>\NTUSER.dat\n\nRegistry key:\nHKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\RunMRU'
+location: 'File: <SYSTEMDRIVE>\Users\<USERNAME>\NTUSER.dat\n\nRegistry key:\nHKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\RunMRU'
 last_updated: 2024-01-07
 sidebar: sidebar
 permalink: windows_registry_runmru.html

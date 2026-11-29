@@ -6,7 +6,7 @@ tags:
   - windows_registry
   - windows_files_and_folders_access
   - windows_program_execution
-location: 'File: <SYSTEMDRIVE>:\Users\<USERNAME>\NTUSER.dat\n\nRegistry subkeys under:\nHKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\\n\nOpenSaveMRU/OpenSavePidlMRU\n\nLastVisitedMRU/LastVisitedPidlMRU/LastVisitedPidlMRULegacy\n\nCIDSizeMRU'
+location: 'File: <SYSTEMDRIVE>\Users\<USERNAME>\NTUSER.dat\n\nRegistry subkeys under:\nHKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\\n\nOpenSaveMRU/OpenSavePidlMRU\n\nLastVisitedMRU/LastVisitedPidlMRU/LastVisitedPidlMRULegacy\n\nCIDSizeMRU'
 last_updated: 2024-01-07
 sidebar: sidebar
 permalink: windows_registry_comdlg32.html

@@ -5,7 +5,7 @@ keywords: hibernation, hiberfil.sys, memory, sleep, fast boot, fast startup, Cle
 tags:
   - memory
   - windows_misc
-location: '<SYSTEMDRIVE>:\hiberfil.sys'
+location: '<SYSTEMDRIVE>\hiberfil.sys'
 last_updated: 2024-03-13
 sidebar: sidebar
 permalink: windows_hiberfilsys.html

@@ -8,7 +8,7 @@ tags:
   - windows_lateral_movement_src
   - windows_remote_desktop
   - windows_remote_desktop_src
-location: 'File: <SYSTEMDRIVE>:\Users\<USERNAME>\NTUSER.dat\n\nRegistry key: HKCU\SOFTWARE\Microsoft\Terminal Server Client\Servers\<IP>'
+location: 'File: <SYSTEMDRIVE>\Users\<USERNAME>\NTUSER.dat\n\nRegistry key: HKCU\SOFTWARE\Microsoft\Terminal Server Client\Servers\<IP>'
 last_updated: 2024-01-18
 sidebar: sidebar
 permalink: windows_registry_terminalserverclient.html

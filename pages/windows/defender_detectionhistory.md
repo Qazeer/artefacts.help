@@ -4,7 +4,7 @@ summary: 'Windows Defender stores information on past detections, from its real-
 keywords: Windows Defender, Defender, DetectionHistory, Detection History, PUA, DHParser, dhparser.exe
 tags:
   - windows_file_knowledge
-location: 'Files, with GUID filenames, under:\n<SYSTEMDRIVE>:\ProgramData\Microsoft\Windows Defender\Scans\History\Service\DetectionHistory\'
+location: 'Files, with GUID filenames, under:\n<SYSTEMDRIVE>\ProgramData\Microsoft\Windows Defender\Scans\History\Service\DetectionHistory\'
 last_updated: 2024-02-06
 sidebar: sidebar
 permalink: windows_defender_detectionhistory.html
@@ -23,7 +23,7 @@ Current threats -> Protection history).
 ### Information of interest
 
 The `DetectionHistory` file(s) are located in subdirectories under
-`<SYSTEMDRIVE>:\ProgramData\Microsoft\Windows Defender\Scans\History\Service\DetectionHistory\`,
+`<SYSTEMDRIVE>\ProgramData\Microsoft\Windows Defender\Scans\History\Service\DetectionHistory\`,
 with a `GUID` filename. The files follow a specific, partially
 non-human readable format, detailed in the
 [DetectionHistory Parser README](https://github.com/jklepsercyber/defender-detectionhistory-parser).

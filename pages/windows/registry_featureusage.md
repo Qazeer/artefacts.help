@@ -5,7 +5,7 @@ keywords: 'FeatureUsage, AppSwitched, ShowJumpView, AppBadgeUpdated, AppLaunch, 
 tags:
   - windows_registry
   - windows_program_execution
-location: 'File: <SYSTEMDRIVE>:\Users\<USERNAME>\NTUSER.dat\n\nRegistry subkeys under:\nHKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FeatureUsage\n\nAppSwitched, ShowJumpView, AppBadgeUpdated, AppLaunch, and TrayButtonClicked'
+location: 'File: <SYSTEMDRIVE>\Users\<USERNAME>\NTUSER.dat\n\nRegistry subkeys under:\nHKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FeatureUsage\n\nAppSwitched, ShowJumpView, AppBadgeUpdated, AppLaunch, and TrayButtonClicked'
 last_updated: 2024-01-06
 sidebar: sidebar
 permalink: windows_registry_featureusage.html

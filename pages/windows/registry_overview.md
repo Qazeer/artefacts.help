@@ -4,7 +4,7 @@ summary: 'The Registry is a feature to store settings, for the operating system 
 keywords: 'HKEY_LOCAL_MACHINE, HKLM, SYSTEM, SOFTWARE, SAM, HKEY_CURRENT_USER, HKCU, NTUSER.dat, UsrClass, Registry Transaction logs, SYSTEM.LOG'
 tags:
   - windows_registry
-location: 'The system-wide registry is mapped to the HKEY_LOCAL_MACHINE (HKLM) root key in memory.\nAssociated files on disk, under <SYSTEMROOT>\System32\config\: SYSTEM, SOFTWARE, SECURITY, SAM.\n\nThe per-user registry is mapped to the HKEY_CURRENT_USER (HKCU) root key in memory.\nAssociated files on disk:\n<SYSTEMDRIVE>:\Users\<USERNAME>\NTUSER.dat\n<SYSTEMDRIVE>:\Users\<USERNAME>\AppData\Local\Microsoft\Windows\UsrClass.dat.'
+location: 'The system-wide registry is mapped to the HKEY_LOCAL_MACHINE (HKLM) root key in memory.\nAssociated files on disk, under <SYSTEMROOT>\System32\config\: SYSTEM, SOFTWARE, SECURITY, SAM.\n\nThe per-user registry is mapped to the HKEY_CURRENT_USER (HKCU) root key in memory.\nAssociated files on disk:\n<SYSTEMDRIVE>\Users\<USERNAME>\NTUSER.dat\n<SYSTEMDRIVE>\Users\<USERNAME>\AppData\Local\Microsoft\Windows\UsrClass.dat.'
 last_updated: 2024-01-03
 sidebar: sidebar
 permalink: windows_registry_overview.html

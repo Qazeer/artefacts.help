@@ -5,7 +5,7 @@ keywords: 'WordWheelQuery, MRU'
 tags:
   - windows_registry
   - windows_files_and_folders_access
-location: 'File: <SYSTEMDRIVE>:\Users\<USERNAME>\NTUSER.dat\n\nRegistry key:\nHKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\WordWheelQuery'
+location: 'File: <SYSTEMDRIVE>\Users\<USERNAME>\NTUSER.dat\n\nRegistry key:\nHKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\WordWheelQuery'
 last_updated: 2024-01-07
 sidebar: sidebar
 permalink: windows_registry_wordwheelquery.html

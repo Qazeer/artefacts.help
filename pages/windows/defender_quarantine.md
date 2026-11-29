@@ -6,7 +6,7 @@ tags:
   - windows_program_execution
   - windows_file_knowledge
   - windows_defense_evasion
-location: 'Quarantined files:\n<SYSTEMDRIVE>:\ProgramData\Microsoft\Windows Defender\Quarantine\ResourceData\n\nMetadata on the detections associated with quarantined files:\n<SYSTEMDRIVE>:\ProgramData\Microsoft\Windows Defender\Quarantine\Entries'
+location: 'Quarantined files:\n<SYSTEMDRIVE>\ProgramData\Microsoft\Windows Defender\Quarantine\ResourceData\n\nMetadata on the detections associated with quarantined files:\n<SYSTEMDRIVE>\ProgramData\Microsoft\Windows Defender\Quarantine\Entries'
 last_updated: 2024-02-18
 sidebar: sidebar
 permalink: windows_defender_quarantine.html

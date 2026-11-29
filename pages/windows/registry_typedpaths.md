@@ -4,7 +4,7 @@ summary: 'The TypedPaths registry key tracks the last 25 entries entered in the 
 keywords: 'TypedPaths, Explorer, MRUList'
 tags:
   - windows_registry
-location: 'File: <SYSTEMDRIVE>:\Users\<USERNAME>\NTUSER.dat\n\nRegistry key: HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\TypedPaths'
+location: 'File: <SYSTEMDRIVE>\Users\<USERNAME>\NTUSER.dat\n\nRegistry key: HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\TypedPaths'
 last_updated: 2024-03-16
 sidebar: sidebar
 permalink: windows_registry_typedpaths.html

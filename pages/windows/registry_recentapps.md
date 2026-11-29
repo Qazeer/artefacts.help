@@ -6,7 +6,7 @@ tags:
   - windows_registry
   - windows_program_execution
   - windows_files_and_folders_access
-location: 'File: <SYSTEMDRIVE>:\Users\<USERNAME>\NTUSER.dat\n\nRegistry key:\nHKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Search\RecentApps\<GUID>'
+location: 'File: <SYSTEMDRIVE>\Users\<USERNAME>\NTUSER.dat\n\nRegistry key:\nHKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Search\RecentApps\<GUID>'
 last_updated: 2024-01-06
 sidebar: sidebar
 permalink: windows_registry_recentapps.html

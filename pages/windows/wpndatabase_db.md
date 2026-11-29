@@ -4,7 +4,7 @@ summary: 'Introduced in Windows 10, the Windows Push Notification service allows
 keywords: notification, Windows Push Notifications, WPN, wpndatabase, instant messaging, instant message, Teams, Slack, Discord, Badge, Tile, Toast
 tags:
   - windows_misc
-location: 'Per-user database and Write-Ahead Logging (WAL) files:\n <SYSTEMDRIVE>:\Users\<USERNAME>\AppData\Local\Microsoft\Windows\Notifications\wpndatabase.db\n <SYSTEMDRIVE>:\Users\<USERNAME>\AppData\Local\Microsoft\Windows\Notifications\wpndatabase.db-wal\n\n System-wide database and Write-Ahead Logging (WAL) files:\n <SYSTEMDRIVE>:\Windows\System32\config\systemprofile\AppData\Local\Microsoft\Windows\Notifications\wpndatabase.db\n <SYSTEMDRIVE>:\Windows\System32\config\systemprofile\AppData\Local\Microsoft\Windows\Notifications\wpndatabase.db-wal'
+location: 'Per-user database and Write-Ahead Logging (WAL) files:\n <SYSTEMDRIVE>\Users\<USERNAME>\AppData\Local\Microsoft\Windows\Notifications\wpndatabase.db\n <SYSTEMDRIVE>\Users\<USERNAME>\AppData\Local\Microsoft\Windows\Notifications\wpndatabase.db-wal\n\n System-wide database and Write-Ahead Logging (WAL) files:\n <SYSTEMDRIVE>\Windows\System32\config\systemprofile\AppData\Local\Microsoft\Windows\Notifications\wpndatabase.db\n <SYSTEMDRIVE>\Windows\System32\config\systemprofile\AppData\Local\Microsoft\Windows\Notifications\wpndatabase.db-wal'
 last_updated: 2024-01-16
 sidebar: sidebar
 permalink: windows_wpndatabase_db.html

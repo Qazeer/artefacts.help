@@ -5,7 +5,7 @@ keywords: 'TypedURLs, URL, Internet Explorer, IE, MRUList'
 tags:
   - windows_registry
   - windows_browsing_history
-location: 'File: <SYSTEMDRIVE>:\Users\<USERNAME>\NTUSER.dat\n\nRegistry key: HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\TypedURLs'
+location: 'File: <SYSTEMDRIVE>\Users\<USERNAME>\NTUSER.dat\n\nRegistry key: HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\TypedURLs'
 last_updated: 2024-01-16
 sidebar: sidebar
 permalink: windows_registry_typedurls.html

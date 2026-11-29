@@ -8,7 +8,7 @@ tags:
   - windows_file_knowledge
   - windows_browsing_history
   - windows_misc
-location: '<SYSTEMDRIVE>:\Users\<USERNAME>\AppData\Local\ConnectedDevicesPlatform\[L.<USERNAME> | *]\ActivitiesCache.db'
+location: '<SYSTEMDRIVE>\Users\<USERNAME>\AppData\Local\ConnectedDevicesPlatform\[L.<USERNAME> | *]\ActivitiesCache.db'
 last_updated: 2024-01-01
 sidebar: sidebar
 permalink: windows_activities_cache.html

@@ -7,7 +7,7 @@ tags:
   - windows_file_knowledge
   - windows_local_persistence
   - windows_local_persistence_user
-location: 'Automatically created LNK files on file access:\n<SYSTEMDRIVE>:\Users\<USERNAME>\AppData\Roaming\Microsoft\Windows\Recent\*.lnk\n\nAutomatically created LNK files for documents opened using Microsoft Office products:\n<SYSTEMDRIVE>:\Users\<USERNAME>\AppData\Roaming\Microsoft\Office\Recent\*.lnk\n\nOther common LNK locations:\n\nUser Desktop folder:\n<SYSTEMDRIVE>:\Users\<USERNAME>\Desktop\*.lnk\n\nStartup folders:\n<SYSTEMDRIVE>:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp\*.lnk\n<SYSTEMDRIVE>:\Users\<USERNAME>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\*.lnk'
+location: 'Automatically created LNK files on file access:\n<SYSTEMDRIVE>\Users\<USERNAME>\AppData\Roaming\Microsoft\Windows\Recent\*.lnk\n\nAutomatically created LNK files for documents opened using Microsoft Office products:\n<SYSTEMDRIVE>\Users\<USERNAME>\AppData\Roaming\Microsoft\Office\Recent\*.lnk\n\nOther common LNK locations:\n\nUser Desktop folder:\n<SYSTEMDRIVE>\Users\<USERNAME>\Desktop\*.lnk\n\nStartup folders:\n<SYSTEMDRIVE>\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp\*.lnk\n<SYSTEMDRIVE>\Users\<USERNAME>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\*.lnk'
 last_updated: 2024-01-03
 sidebar: sidebar
 permalink: windows_lnk.html

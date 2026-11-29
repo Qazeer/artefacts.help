@@ -5,7 +5,7 @@ keywords: Search database, Windows.edb, Windows.db, Windows-gather.db
 tags:
   - windows_file_knowledge
   - windows_browsing_history
-location: 'Starting from Windows 11:\n<SYSTEMDRIVE>:\ProgramData\Microsoft\Search\Data\Applications\Windows\Windows.db\n<SYSTEMDRIVE>:\ProgramData\Microsoft\Search\Data\Applications\Windows\Windows-gather.db\n\nWindows 7 to Windows 10:\n<SYSTEMDRIVE>:\ProgramData\Microsoft\Search\Data\Applications\Windows\Windows.edb\n\nWindows XP:\n<SYSTEMDRIVE>:\Documents and Settings\All user\Application Data\Microsoft\Search\Data\Application\Windows\Windows.edb'
+location: 'Starting from Windows 11:\n<SYSTEMDRIVE>\ProgramData\Microsoft\Search\Data\Applications\Windows\Windows.db\n<SYSTEMDRIVE>\ProgramData\Microsoft\Search\Data\Applications\Windows\Windows-gather.db\n\nWindows 7 to Windows 10:\n<SYSTEMDRIVE>\ProgramData\Microsoft\Search\Data\Applications\Windows\Windows.edb\n\nWindows XP:\n<SYSTEMDRIVE>\Documents and Settings\All user\Application Data\Microsoft\Search\Data\Application\Windows\Windows.edb'
 last_updated: 2024-01-01
 sidebar: sidebar
 permalink: windows_search_db.html

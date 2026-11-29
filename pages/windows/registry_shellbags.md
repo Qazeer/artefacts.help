@@ -5,7 +5,7 @@ keywords: Shellbags, BagMRU, ShellBagsExplorer, SBECmd, MRUListEx
 tags:
   - windows_registry
   - windows_files_and_folders_access
-location: 'Locations starting from Windows 7:\n\n Windows Explorer activity:\n\n File:\n <SYSTEMDRIVE>:\Users\<USERNAME>\AppData\Local\Microsoft\Windows\UsrClass.dat\n\n Registry keys:\n HKCU\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\BagMRU\n HKCU\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\Bags\n\n Desktop and Network locations activity:\n\n File:\n <SYSTEMDRIVE>:\Users\<USERNAME>\NTUSER.dat\n\n Registry keys:\n HKCU\Software\Microsoft\Windows\Shell\BagMRU\n HKCU\Software\Microsoft\Windows\Shell\Bags.'
+location: 'Locations starting from Windows 7:\n\n Windows Explorer activity:\n\n File:\n <SYSTEMDRIVE>\Users\<USERNAME>\AppData\Local\Microsoft\Windows\UsrClass.dat\n\n Registry keys:\n HKCU\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\BagMRU\n HKCU\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\Bags\n\n Desktop and Network locations activity:\n\n File:\n <SYSTEMDRIVE>\Users\<USERNAME>\NTUSER.dat\n\n Registry keys:\n HKCU\Software\Microsoft\Windows\Shell\BagMRU\n HKCU\Software\Microsoft\Windows\Shell\Bags.'
 last_updated: 2024-01-05
 sidebar: sidebar
 permalink: windows_registry_shellbags.html

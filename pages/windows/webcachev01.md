@@ -5,7 +5,7 @@ keywords: 'WebCacheV01, WebCacheV01.dat, ESE, file://'
 tags:
   - windows_files_and_folders_access
   - windows_browsing_history
-location: '<SYSTEMDRIVE>:\Users\<USERNAME>\AppData\Local\Microsoft\Windows\WebCacheV01.dat'
+location: '<SYSTEMDRIVE>\Users\<USERNAME>\AppData\Local\Microsoft\Windows\WebCacheV01.dat'
 last_updated: 2024-01-07
 sidebar: sidebar
 permalink: windows_webcachev01.html
