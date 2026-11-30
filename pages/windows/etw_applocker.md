@@ -60,34 +60,34 @@ AppLocker provides different default rules for each file type category:
 
   - **Scripts**
 
-  Similarly, the default scripts rules allow the members of the local
-  Administrators group (SID `S-1-5-32-544`) to execute any scripts, while the
-  other users can only execute scripts from the `%PROGRAMFILES%` and `%WINDIR%`
-  folders.
+    Similarly, the default scripts rules allow the members of the local
+    Administrators group (SID `S-1-5-32-544`) to execute any scripts, while
+    the other users can only execute scripts from the `%PROGRAMFILES%` and
+    `%WINDIR%` folders.
 
   - **Windows Installer**
 
-  The default Windows Installer rules allow the members of the local
-  Administrators group (SID `S-1-5-32-544`) to execute any Windows Installer
-  files, while other users may only execute Windows Installer files that are
-  digitally signed (by any authority) or located in the `%WINDIR%\Installer\`
-  folder.
+    The default Windows Installer rules allow the members of the local
+    Administrators group (SID `S-1-5-32-544`) to execute any Windows Installer
+    files, while other users may only execute Windows Installer files that are
+    digitally signed (by any authority) or located in the
+    `%WINDIR%\Installer\` folder.
 
   - **Packaged Apps**
 
-  By default, any user (`Everyone`) can execute packaged apps digitally signed
-  by any authority.
+    By default, any user (`Everyone`) can execute packaged apps digitally
+    signed by any authority.
 
   - **Shared Libraries and Controls**
 
-  The `Dynamic Link Libraries (DLL)` rules must be enforced through advanced
-  configuration, as they can affect system performance. In a basic AppLocker
-  configuration, DLL rules may not be enforced.
-  
-  If enforced, the default DLL rules work in the same fashion as the
-  executables and scripts rules. The members of the local Administrators group
-  (SID `S-1-5-32-544`) can load any DLL, while the other users can only load
-  DLLs from the `%PROGRAMFILES%` and `%WINDIR%` folders.
+    The `Dynamic Link Libraries (DLL)` rules must be enforced through advanced
+    configuration, as they can affect system performance. In a basic AppLocker
+    configuration, DLL rules may not be enforced.
+
+    If enforced, the default DLL rules work in the same fashion as the
+    executables and scripts rules. The members of the local Administrators
+    group (SID `S-1-5-32-544`) can load any DLL, while the other users can only
+    load DLLs from the `%PROGRAMFILES%` and `%WINDIR%` folders.
 
 #### Extract AppLocker configuration
 
@@ -100,8 +100,7 @@ file system paths, publishers for digitally signed files, or `Authenticode`
 hashes.
 
 ```bash
-Get-WinEvent -LogName "Microsoft-Windows-AppLocker/EXE and DLL"
-
+# Retrieves the effectively applied AppLocker rules.
 Get-AppLockerPolicy -Effective | Select-Object -ExpandProperty RuleCollections
 ```
 
