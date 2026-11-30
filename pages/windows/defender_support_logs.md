@@ -319,7 +319,7 @@ Process Exclusions:
   C:\Microsoft System Center 2012\xxx\SQL\MSRS10_50.MSDPM2012\Reporting Services\ReportServer\bin\ReportingServicesService.exe
 Path Exclusions:
   C:\Windows\Security\Database\*.chk
-  %windidr%\SoftwareDistribution\Datastore\*.*
+  %windir%\SoftwareDistribution\Datastore\*.*
 Ext Exclusions:
   .DBF
   .NDF
