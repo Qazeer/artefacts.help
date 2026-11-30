@@ -1,7 +1,7 @@
 ---
 title: Windows - Devices terminology
 summary: 'The Windows operating system uses a number of "device identification strings" and "device instance identification strings" to identify devices that are plugged into/installed on a computer, and their instances.\n\nThe following identification strings are defined: vendor ID, product ID, device ID, hardware ID, instance ID, device instance ID, and container ID.\n\nThese various identifiers can be used to uniquely identify USB drives plugged into a computer, and are referenced in various registry keys, ETW events, and log files.'
-keywords: 'vendor ID, product ID, device ID, hardware ID, instance ID, device instance ID, container ID, device interface class'
+keywords: 'vendor ID, product ID, device ID, hardware ID, instance ID, device instance ID, container ID, device setup class, device interface class, GUID_DEVINTERFACE_DISK, GUID_DEVINTERFACE_VOLUME'
 tags:
   - windows_system_information
   - windows_usb_activity
@@ -50,14 +50,29 @@ The following `identification strings` are defined:
     more device nodes (`devnodes`) that originated from a particular physical
     device.
 
-  - The `device interface class` represents the type of the device (storage
-    devices, USB devices, Bluetooth devices, etc.). Each
-    `device interface class` is associated with a unique `GUID`, defined by
-    Microsoft. The list of `GUIDs` by category of device can be found
+  - The `device setup class` groups the devices that are installed and
+    configured in the same manner, and thus represents the type of the device
+    (disk drives, USB controllers and hubs, Bluetooth devices, etc.). Each
+    `device setup class` is associated with a `GUID`, defined by Microsoft for
+    most types of devices. The list of the system-defined
+    `device setup classes` can be found
+    [in the Microsoft documentation](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/system-defined-device-setup-classes-available-to-vendors).
+    Example of the `DiskDrive` `device setup class` `GUID` (hard disk drives):
+    `{4d36e967-e325-11ce-bfc1-08002be10318}`.
+
+  - The `device interface class` represents a functionality exposed by a
+    device (and its driver) to the other system components and to user-mode
+    applications. A device can register device interfaces for multiple
+    `device interface classes` (for instance, a disk that can be mounted
+    registers for both the disk and the mountable device interface classes).
+    Each `device interface class` is associated with a unique `GUID`, with the
+    list of the system-defined `device interface classes` available
     [in the Microsoft documentation](https://learn.microsoft.com/en-us/previous-versions//ff553412(v=vs.85)).
-      - External physical storage `GUID`:
+      - Disk devices `GUID` (`GUID_DEVINTERFACE_DISK`), for all hard disk
+        storage devices (internal or external, such as USB drives):
         `{53f56307-b6bf-11d0-94f2-00a0c91efb8b}`.
-      - Logical volumes `GUID`: `{53f5630d-b6bf-11d0-94f2-00a0c91efb8b}`.
+      - Volume devices `GUID` (`GUID_DEVINTERFACE_VOLUME`):
+        `{53f5630d-b6bf-11d0-94f2-00a0c91efb8b}`.
 
 ### References
 
@@ -72,3 +87,7 @@ The following `identification strings` are defined:
   - [Microsoft - Device instance ID](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/device-instance-ids)
 
   - [Microsoft - Container ID](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/container-ids)
+
+  - [Microsoft - Overview of device setup classes](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/overview-of-device-setup-classes)
+
+  - [Microsoft - Overview of device interface classes](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/overview-of-device-interface-classes)
