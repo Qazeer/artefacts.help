@@ -7,7 +7,7 @@ tags:
   - windows_file_knowledge
   - windows_files_and_folders_access
   - windows_defense_evasion
-location: 'Log files, and notably "MPLog-YYMMDD-hhmmss.log", under:\n\n<SYSTEMDRIVE>\ProgramData\Microsoft\Windows Defender\Support'
+location: 'Log files, and notably "MPLog-YYYYMMDD-hhmmss.log" ("MPLog-MMDDYYYY-hhmmss.log" with the older Windows Defender platforms), under:\n\n<SYSTEMDRIVE>\ProgramData\Microsoft\Windows Defender\Support'
 last_updated: 2024-01-31
 sidebar: sidebar
 permalink: windows_defender_support_logs.html
@@ -21,8 +21,8 @@ folder: windows
 
 | File | Description |
 |------|-------------|
-| `MPLog-YYMMDD-hhmmss.log` | The `Microsoft Protection Log` (`MPLog`) log includes a number of event types related to past `Windows Defender` scanning activity and detections, notably to help troubleshoot performance issues related to real-time protection. <br><br> The `MPLog` can be a source of historical information on: <br> - Program and suspicious command line executions. <br> - File existence and access. <br> - `Windows Defender` configuration state and detections. |
-| `MPScanSkip-YYMMDD-hhmmss.log` | The `Microsoft Scan Skip` (`MPScanSkip`) log stores information on `Windows Defender` scans that were skipped or aborted. A scan can be aborted for a number of reasons, including reaching the timeout limit. <br><br> The `MPScanSkip` log can be a source of historical information on files that were not scanned, or only partially scanned, by `Windows Defender`. |
+| `MPLog-YYYYMMDD-hhmmss.log` <br><br> (`MPLog-MMDDYYYY-hhmmss.log` with the older `Windows Defender` platforms, such as the platform versions `4.3` to `4.10` built into `Windows 8.1` to `Windows Server 2016`) | The `Microsoft Protection Log` (`MPLog`) log includes a number of event types related to past `Windows Defender` scanning activity and detections, notably to help troubleshoot performance issues related to real-time protection. <br><br> The `MPLog` can be a source of historical information on: <br> - Program and suspicious command line executions. <br> - File existence and access. <br> - `Windows Defender` configuration state and detections. |
+| `MPScanSkip-YYYYMMDD-hhmmss.log` | The `Microsoft Scan Skip` (`MPScanSkip`) log stores information on `Windows Defender` scans that were skipped or aborted. A scan can be aborted for a number of reasons, including reaching the timeout limit. <br><br> The `MPScanSkip` log can be a source of historical information on files that were not scanned, or only partially scanned, by `Windows Defender`. |
 
 ### Microsoft Protection Log (MPLog)
 
