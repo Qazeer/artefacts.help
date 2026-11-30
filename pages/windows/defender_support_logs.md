@@ -249,9 +249,10 @@ Example:
 `Windows Defender` seems to make "Cloud" queries on suspicious files, generating
 "Issuing SDN query" events. However, other events may be generated instead (as
 shown below), depending on the `Windows Defender` version. This event likely
-depends on the activation of "Cloud-delivered protection"
-(`SubmitSamplesConsent` set to `0x1`). The feature and the associated event
-type are not documented.
+depends on the activation of "Cloud-delivered protection" (`MAPSReporting`
+preference, `SpynetReporting` policy registry value, set to `1` or `2`) and
+automatic submission of file samples (controlled by the `SubmitSamplesConsent`
+setting). The feature and the associated event type are not documented.
 
 Format:
 
