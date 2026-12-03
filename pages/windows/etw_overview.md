@@ -11,9 +11,9 @@ permalink: windows_etw_overview.html
 folder: windows
 ---
 
-Overall system usage: account authentication successes and failures, local
-account and group management, Windows service or scheduled task operations,
-PowerShell activity, etc.
+The Windows event logs record information on the overall system usage: account
+authentication successes and failures, local account and group management,
+Windows service or scheduled task operations, PowerShell activity, etc.
 
 `Event Tracing` is broken into three distinct components:
 
@@ -52,3 +52,11 @@ Four types of channels are supported: `Admin`, `Operational`, `Analytic`, and
 
 `Provider` example: `Microsoft-Windows-TerminalServices-RemoteConnectionManager`.
 Associated `channel` example: `Microsoft-Windows-TerminalServices-RemoteConnectionManager/Operational`.
+
+### References
+
+  - [Microsoft - About Event Tracing](https://learn.microsoft.com/en-us/windows/win32/etw/about-event-tracing)
+
+  - [Microsoft - Defining Channels](https://learn.microsoft.com/en-us/windows/win32/wes/defining-channels)
+
+  - [Microsoft - Event Logging Security](https://learn.microsoft.com/en-us/windows/win32/eventlog/event-logging-security)
