@@ -36,10 +36,16 @@ consumed (in memory) by a consumer through a `trace session`.
 
 Event `trace sessions` record events by subscribing to one or more `providers`
 and may write to a log file. Events can only be written to one `channel` at a
-time, but can also be collected by up to 7 `trace sessions`.
+time, but can also be collected by up to 7 other `trace sessions` (as
+manifest-based providers can be enabled by up to eight `trace sessions`
+simultaneously).
 
 `Security`, `System`, and `Application` are legacy `channels`. Only the
-`LSASS` process can write to the `Security` channel.
+`LSASS` process can write to the `Security` channel. Other processes holding
+the `SeAuditPrivilege` privilege ("Generate security audits" user right) can
+however generate security audit events, which are written by `LSASS`, through
+the `Authz` API (`AuthzRegisterSecurityEventSource` and
+`AuthzReportSecurityEvent` functions).
 
 Four types of channels are supported: `Admin`, `Operational`, `Analytic`, and
 `Debug`.
