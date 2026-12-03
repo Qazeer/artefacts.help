@@ -16,14 +16,16 @@ folder: linux
 
 ### Overview
 
-When an `SSH` connection is being established, the server sends its public host
-key to the client and proves knowledge of the associated private host key. The
-host keys are generally generated upon the installation of the `SSH` service
-and are used for server-side authentication of the `SSH` server.
+When an `SSH` connection is being established, before user authentication
+happens, the server sends its public host key to the client and proves
+knowledge of the associated private host key. The host keys are generally
+generated upon the installation of the `SSH` service and are used for
+server-side authentication of the `SSH` server.
 
 The `OpenSSH` client stores the public host key of hosts that were previously
-accessed. These keys, called "known host keys", are stored in the `known_hosts`
-text-based files. The `known_hosts` file can be system-wide
+connected to (even if the user authentication failed, and the remote system was
+not accessed). These keys, called "known host keys", are stored in the
+`known_hosts` text-based files. The `known_hosts` file can be system-wide
 (`/etc/ssh/ssh_known_hosts`) or user-scoped (`~/.ssh/known_hosts`). The
 `/etc/ssh/ssh_known_hosts2` and `~/.ssh/known_hosts2` files are also read by
 default by the `OpenSSH` client (`GlobalKnownHostsFile` and
@@ -52,7 +54,9 @@ man-in-the-middle network attacks. If the public host key of a known host
 changes, the `SSH` client will display an alert.
 
 *The `known_hosts` file is one of the few endpoint disk artefacts that can be
-used to identify outgoing `SSH` connections.*
+used to identify outgoing `SSH` connection attempts. However, as remote servers
+are added to the file even if the user authentication later failed, the
+`known_hosts` file can not be used as an evidence of access.*
 
 ### Information of interest
 
