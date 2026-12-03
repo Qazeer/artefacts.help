@@ -34,24 +34,35 @@ Privileged logons will generate an additional `Security` event: `4672: Special
 privileges assigned to new logon`.
 
 The `4624` event yields information such as:
-  - The SID `SubjectUserSid`, account name `SubjectUserName`, and domain
-    `SubjectDomainName` of the user logging in.
+  - The SID (`TargetUserSid`), account name (`TargetUserName`), and domain
+    (`TargetDomainName`) of the user that logged in.
+
+  - The SID (`SubjectUserSid`), account name (`SubjectUserName`), and domain
+    (`SubjectDomainName`) of the account that requested the logon, usually the
+    local `SYSTEM` account or the `NULL SID`/`S-1-0-0` (with the account name
+    and domain set to `-`) for network logons.
+
+  - The `TargetLogonId` field identifying the logon session, which can be
+    correlated with various other `Security` events.
+
   - The source machine hostname `WorkstationName`, IP `IpAddress`, and port
     `IpPort` if the event corresponds to a remote login (otherwise the three
     aforementioned fields are set to `-`).
+
   - The authentication protocol in the `AuthenticationPackageName` field
     (`NTLM`, `Kerberos`, or `Negotiate`) used for the logon. If the logon is
     made through the `NTLM` protocol, the `LmPackageName` field precisely
     identifies the `NTLM` version in use (`LM`, `NTLM V1`, `NTLM V2`).
+
   - The logon type in the `LogonType` field (detailed below).
+
   - The privilege level in the `ElevatedToken` field. If set to `%%1842`
     (`Yes`), the session the event represents runs in an elevated context. The
     event can be correlated with the `Security` event `EID: 4672` to precisely
     identify the privilege tokens of the session.
+
   - The impersonation level of the event in the `ImpersonationLevel` field
     (detailed below).
-  - The `LogonID` field identifying the logon session, which can be correlated
-    with various other `Security` events.
 
 #### LogonType
 
@@ -81,7 +92,8 @@ The `ImpersonationLevel` field may take the following values:
 
 | Flag | Correspondence | Description |
 |------|----------------|-------------|
-| `-` | `SecurityAnonymous` | The server process cannot obtain security information about the client. |
+| `-` | Not applicable | No impersonation level, such as for the `SYSTEM` logon session created at system startup (logon type `0`). |
+| `%%1831` | `SecurityAnonymous` (displayed as an empty string) | The server process cannot obtain security information about the client. |
 | `%%1832` | `Identification` | The server process can obtain information about the client but cannot impersonate the client and thus the client has no privileges. |
 | `%%1833` | `Impersonation` | The server process can obtain information and impersonate the client's security context on the local system. |
 | `%%1840` | `Delegation` | The server process can impersonate the client's security context on remote systems. |
@@ -108,8 +120,9 @@ following privileges:
   - SeRestorePrivilege
   - SeTakeOwnershipPrivilege
 
-The `SubjectLogonId` field can be correlated with the `Security` event
-`EID: 4624` in order to retrieve more information on the logon session.
+The `SubjectLogonId` field can be correlated with the `TargetLogonId` field of
+the `Security` event `EID: 4624` in order to retrieve more information on the
+logon session.
 
 ### Tool(s)
 
