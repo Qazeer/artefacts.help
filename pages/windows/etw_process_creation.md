@@ -1,7 +1,7 @@
 ---
 title: Windows - ETW - Process creation
-summary: 'Process creation event.\n\nRequires "Audit Process Creation" to be enabled and ProcessCreationIncludeCmdLine_Enabled to be enabled for the command line to be logged.\n\nEvents:\n\n Event ID 4688: "A new process has been created".\n\nEvent ID 4689: "Process Termination: Success and Failure".'
-keywords: 'Audit Process Creation, ProcessCreationIncludeCmdLine_Enabled, 4688, A new process has been created, 4689, TokenElevationType, NewProcessName, ParentProcessName, SubjectLogonId'
+summary: 'Process creation event.\n\nRequires "Audit Process Creation" to be enabled and ProcessCreationIncludeCmdLine_Enabled to be enabled for the command line to be logged.\n\nEvents:\n\n Event ID 4688: "A new process has been created".\n\nEvent ID 4689: "A process has exited" (requires "Audit Process Termination" to be enabled).'
+keywords: 'Audit Process Creation, Audit Process Termination, ProcessCreationIncludeCmdLine_Enabled, 4688, A new process has been created, 4689, A process has exited, TokenElevationType, NewProcessName, ParentProcessName, SubjectLogonId'
 tags:
   - windows_etw
   - windows_program_execution
@@ -17,7 +17,7 @@ folder: windows
 | Channel | Conditions | Events |
 |---------|------------|--------|
 | `Security` | Requires `Audit Process Creation` to be enabled. <br><br> Requires `ProcessCreationIncludeCmdLine_Enabled` to be enabled for the command line to be logged. | Event `4688: A new process has been created`. <br><br> Logged upon the creation of every new process on the system. |
-| `Security` | Requires `Audit Process Creation` to be enabled. | Event `4689: Process Termination: Success and Failure`. <br><br> Logged upon the termination of a process. |
+| `Security` | Requires `Audit Process Termination` to be enabled. | Event `4689: A process has exited`. <br><br> Logged upon the termination of a process. |
 
 ### Fields of interest
 
