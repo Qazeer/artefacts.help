@@ -1,7 +1,7 @@
 ---
 title: Windows - ETW - Process creation
 summary: 'Process creation event.\n\nRequires "Audit Process Creation" to be enabled and ProcessCreationIncludeCmdLine_Enabled to be enabled for the command line to be logged.\n\nEvents:\n\n Event ID 4688: "A new process has been created".\n\nEvent ID 4689: "A process has exited" (requires "Audit Process Termination" to be enabled).'
-keywords: 'Audit Process Creation, Audit Process Termination, ProcessCreationIncludeCmdLine_Enabled, 4688, A new process has been created, 4689, A process has exited, TokenElevationType, NewProcessName, ParentProcessName, SubjectLogonId'
+keywords: 'Audit Process Creation, Audit Process Termination, ProcessCreationIncludeCmdLine_Enabled, 4688, A new process has been created, 4689, A process has exited, TokenElevationType, NewProcessName, NewProcessId, ParentProcessName, SubjectLogonId'
 tags:
   - windows_etw
   - windows_program_execution
@@ -24,8 +24,9 @@ folder: windows
 #### Process and parent process names
 
 The `NewProcessName` field stores the full path of the process's executable and
-the `ProcessId` field the `Process ID (PID)` of the process. The
-`ParentProcessName` field logs the parent process's executable full path and
+the `NewProcessId` field the `Process ID (PID)` of the process. The
+`ProcessId` field stores the `PID` of the creator (parent) process and the
+`ParentProcessName` field logs the parent process's executable full path, which
 can be used to identify suspicious process activity, such as `outlook.exe` or
 `iexplore.exe` starting `cmd.exe` or `powershell.exe` processes.
 
