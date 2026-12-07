@@ -42,10 +42,12 @@ events into a CSV timeline.
 
 ### References
 
-  - [13Cubed - RDP Event Log Forensics](https://www.youtube.com/watch?v=OlENso8_u7s)
+  - [13Cubed - RDP Event Log Forensics](https://www.youtube.com/watch?v=myzG11BP3Sk)
 
   - [13Cubed - RDP Authentication vs. Authorization](https://www.youtube.com/watch?v=OlENso8_u7s)
 
   - [DFIR on the Mountain - RDP Event Log DFIR](https://dfironthemountain.wordpress.com/2019/02/15/rdp-event-log-dfir/)
+
+  - [Ponder The Bits - Jonathon Poling - Windows RDP-Related Event Logs: Identification, Tracking, and Investigation](https://ponderthebits.com/2018/02/windows-rdp-related-event-logs-identification-tracking-and-investigation/)
 
   - [Stephan Berger @malmoeb - Tweet 16777216](https://x.com/malmoeb/status/1519710302820089857)
