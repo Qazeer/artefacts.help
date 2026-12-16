@@ -23,7 +23,8 @@ Windows operating system.
 One of three profiles is activated automatically for each network interface:
 
   - `Domain` profile: used when an Active Directory-joined endpoint is connected
-    to the domain network. The `Domain` profile is the least restrictive.
+    to the domain network. The `Domain` profile is intended to be the least
+    restrictive.
 
   - `Private` profile: applied to a network adapter when it is connected to a
     network that is identified by the user as a private network. Windows
@@ -31,7 +32,7 @@ One of three profiles is activated automatically for each network interface:
     network features.
 
   - `Public` profile: applied to a network adapter by default, or if set by the
-    user. The `Public` profile is the most restrictive.
+    user. The `Public` profile is intended to be the most restrictive.
 
 By default, the `Windows Firewall` blocks inbound connections and allows
 outbound connections that do not match a rule.
@@ -48,7 +49,7 @@ outbound connections that do not match a rule.
 
 | Channel | Conditions | Events |
 |---------|------------|--------|
-| `Microsoft-Windows-Windows Firewall With Advanced Security/Firewall` | Default configuration. | Events `2004`, `2071`, and `2097` (depending on the Windows operating system version): `A rule has been added to the Windows Defender Firewall exception list`. <br><br> Logged whenever a new rule is configured for the `Windows Firewall`. <br><br> Information of interest: <br> - The rule name and identifier. <br> - The rule parameters: <br> > Impacted `Windows Firewall` profile(s) (`Public`, `Private`, `Domain`). <br> > Origin and direction (local or remote). <br> > Action (allow or deny traffic). <br> > Network protocol (any, `TCP`, `UDP`, `ICMP`, ...). <br> > Impacted application path (if any). <br> > Local/remote IP address(es) and port(s) (if any). <br> > ... <br> - The `SID` of the user and the process that created the rule. |
+| `Microsoft-Windows-Windows Firewall With Advanced Security/Firewall` | Default configuration. | Events `2004`, `2071`, and `2097` (depending on the Windows operating system version): `A rule has been added to the Windows Defender Firewall exception list`. <br><br> Logged whenever a new rule is configured for the `Windows Firewall`. <br><br> Information of interest: <br> - The rule name and identifier. <br> - The rule parameters: <br> > Impacted `Windows Firewall` profile(s) (`Public`, `Private`, `Domain`). <br> > Origin (store from which the rule originates, such as `Local`, `Group Policy`, or `Dynamic`). <br> > Direction (`Inbound` or `Outbound`). <br> > Action (allow or deny traffic). <br> > Network protocol (any, `TCP`, `UDP`, `ICMP`, ...). <br> > Impacted application path (if any). <br> > Local/remote IP address(es) and port(s) (if any). <br> > ... <br> - The `SID` of the user and the process that created the rule. |
 | `Microsoft-Windows-Windows Firewall With Advanced Security/Firewall` | Default configuration. | Events `2005` and `2099` (depending on the Windows operating system version): `A rule has been modified in the Windows Defender Firewall exception list`. <br><br> Logged whenever a `Windows Firewall` rule is modified. <br><br> Holds exactly the same information of interest as rule creation events `2004`, `2071`, and `2097`. All the parameters of the modified rule are logged, whether they were updated or not. The modified value is not highlighted, and the previous values are not logged. |
 | `Microsoft-Windows-Windows Firewall With Advanced Security/Firewall` | Default configuration. | Events `2006`, `2033`, and `2052` (depending on the Windows operating system version): `A rule has been deleted in the Windows Firewall exception list`. <br><br> Logged whenever a `Windows Firewall` rule is deleted. <br><br> Information of interest: <br> - The rule name and identifier. <br> - The `SID` of the user and the process that deleted the rule. |
 | `Security` | Requires `Audit MPSSVC Rule-Level Policy Change` to be enabled. | Event `4946: A change has been made to Windows Firewall exception list. A rule was added`. <br> Event `4947: A change has been made to Windows Firewall exception list. A rule was modified`. <br> Event `4948: A change has been made to Windows Firewall exception list. A rule was deleted`. <br><br> Logged whenever a `Windows Firewall` rule is created/modified/deleted. <br><br> Information of interest: <br> - The `Windows Firewall` profile(s) the rule is applied to. <br> - The rule name and identifier. <br><br> The information provided on the impacted rule is thus minimal and does not include rule parameters. |
