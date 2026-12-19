@@ -9,6 +9,7 @@ tags:
   - windows_remote_desktop
   - windows_remote_desktop_src
   - windows_remote_desktop_dst
+location: 'Source host:\n<WINDIR>\System32\mstsc.exe\n\nDestination host:\n<WINDIR>\System32\rdpclip.exe\n<WINDIR>\System32\TSTheme.exe'
 last_updated: 2024-06-16
 sidebar: sidebar
 permalink: windows_rdp_processes.html
@@ -47,3 +48,9 @@ The following processes are related to `RDP` activity on the destination host:
     as is `rdpclip`, every time an interactive `RDP` session is
     successfully established. A new `TSTheme` instance also appears to be
     reliably executed upon the session closure.
+
+### References
+
+  - [Microsoft - mstsc](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/mstsc)
+
+  - [JPCERT/CC - Tool Analysis Result Sheet - RDP (Remote Desktop Protocol)](https://jpcertcc.github.io/ToolAnalysisResultSheet/details/mstsc.htm)
