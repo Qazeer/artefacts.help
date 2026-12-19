@@ -22,7 +22,9 @@ A `Prefetch` file can be created even if the executable did not successfully
 run.
 
 Whether the `Prefetch` feature is enabled is configured by the
-`EnablePrefetcher` registry key:
+`EnablePrefetcher` registry value (`REG_DWORD`), under the
+`HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PrefetchParameters`
+key:
   - `0`/undefined: disabled (default on Windows Server operating systems).
     **`Prefetch` is thus disabled by default on Windows Server operating
     systems**.
@@ -96,5 +98,7 @@ PECmd.exe [-q --csv <CSV_DIRECTORY_OUTPUT>] -d <C:\Windows\Prefetch | C:\ | DIRE
 ### References
 
   - [Forensic Focus - Oleg Skulkin - Hunting For Attackers' Tactics And Techniques With Prefetch Files](https://www.forensicfocus.com/articles/hunting-for-attackers-tactics-and-techniques-with-prefetch-files/)
+
+  - [Microsoft - Disabling Prefetch](https://learn.microsoft.com/en-us/previous-versions/windows/embedded/ms940847(v=winembedded.5))
 
   - [13Cubed - Prefetch Deep Dive](https://www.youtube.com/watch?v=f4RAtR_3zcs)
