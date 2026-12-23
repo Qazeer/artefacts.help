@@ -49,9 +49,11 @@ the file can be in different states:
     support (and is thus not generally available on virtual machines).
 
 The `hiberfil.sys` file is zeroed out after a system boot starting from
-`Windows 8 / 8.1`, and may also be zeroed out on system shutdown if the
-`ClearPageFileAtShutdown` registry setting is enabled (set to `0x1`). As such,
-the `hiberfil.sys` file must be retrieved from a powered-off system.
+`Windows 8 / 8.1`. Additionally, if the `ClearPageFileAtShutdown` registry
+setting (`Shutdown: Clear virtual memory pagefile` policy) is enabled (set to
+`0x1`), the `hiberfil.sys` file is cleared at shutdown if hibernation is
+disabled. As such, the `hiberfil.sys` file must be retrieved from a powered-off
+system.
 
 The structure of the `hiberfil.sys` file has evolved starting with
 `Windows 8`, with notable changes in the compression methods used. There are
@@ -97,3 +99,5 @@ volatility3 -f <HIBERNATION_FILE> windows.hibernation.Dump --version <VERSION>
   - [FORENSICXLAB - Volatility3: Modern Windows Hibernation file analysis](https://www.forensicxlab.com/posts/hibernation/)
 
   - [ArsenalRecon - Hibernation Recon FAQs](https://arsenalrecon.com/products/hibernation-recon/faqs)
+
+  - [Microsoft - Shutdown: Clear virtual memory pagefile](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/shutdown-clear-virtual-memory-pagefile)
