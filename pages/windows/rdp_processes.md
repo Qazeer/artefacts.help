@@ -26,7 +26,7 @@ The following processes are related to `RDP` activity on the source host:
     remote server can be specified directly using the `/v:` command-line
     parameter. If the remote server is specified through the command line,
     [ETW process logging](./etw_process_creation.md) or
-    [mstsc's `Jumplists`](./jumplists.md#remote-desktop-connection-mstscexe)
+    [mstsc's `JumpLists`](./jumplists.md#remote-desktop-connection-mstscexe)
     can be leveraged to determine the remote host reached.
 
 ### Destination host

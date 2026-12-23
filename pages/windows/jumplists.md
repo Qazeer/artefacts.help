@@ -1,7 +1,7 @@
 ---
-title: Jumplists
-summary: 'Introduced in Windows 7, Jumplists are linked to a taskbar user experience-enhancing feature that allows users to "jump" to files, folders, or other elements by right-clicking on open applications in the Windows taskbar.\n\nInformation of interest: target file absolute path, size, attributes, and Modified, Access, and Birth timestamps (updated whenever the file is "jumped" to).\n\nRemote desktop connections made using the Windows built-in mstsc.exe client will generate an entry in the AutomaticDestinations JumpList that may reference the remote host.'
-keywords: Jumplists
+title: Windows - JumpLists
+summary: 'Introduced in Windows 7, JumpLists are linked to a taskbar user experience-enhancing feature that allows users to "jump" to files, folders, or other elements by right-clicking on open applications in the Windows taskbar.\n\nInformation of interest: target file absolute path, size, attributes, and Modified, Access, and Birth timestamps (updated whenever the file is "jumped" to).\n\nRemote desktop connections made using the Windows built-in mstsc.exe client will generate an entry in the AutomaticDestinations JumpList that may reference the remote host.'
+keywords: JumpLists
 tags:
   - windows_files_and_folders_access
   - windows_file_knowledge
@@ -18,13 +18,13 @@ folder: windows
 
 ### Overview
 
-Introduced in `Windows 7`, `Jumplists` are linked to a taskbar user
+Introduced in `Windows 7`, `JumpLists` are linked to a taskbar user
 experience-enhancing feature that allows users to "jump" to files, folders,
 or other elements by right-clicking on open applications in the `Windows
 taskbar`. The `Windows Explorer`'s `Quick Access` feature also stores entries
-in `Jumplists`.
+in `JumpLists`.
 
-Two forms of `Jumplists` are created:
+Two forms of `JumpLists` are created:
 
   - automatic entries for recently accessed items, stored in
     `*.automaticDestinations-ms` files. Items manually "pinned" by users to an
@@ -50,7 +50,7 @@ each application is thus stored in two separate files of different formats:
   - `CustomDestinations` `JumpLists` are stored as `CUSTOMDESTINATIONS-MS`
     files, also comparable to a series of `shortcut files`.
 
-Applications may handle `Jumplists` differently, with different entries being
+Applications may handle `JumpLists` differently, with different entries being
 created/updated on different actions by specific applications.
 
 ### Information of interest
