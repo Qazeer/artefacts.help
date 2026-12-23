@@ -27,11 +27,15 @@ in `Jumplists`.
 Two forms of `Jumplists` are created:
 
   - automatic entries for recently accessed items, stored in
-    `*.automaticDestinations-ms` files.
+    `*.automaticDestinations-ms` files. Items manually "pinned" by users to an
+    application's `JumpList` are also stored in these files (with a pinned
+    status in their entry in the `DestList` stream).
 
-  - custom entries in `*.customDestinations-ms` files for items manually
-    "pinned" (by users or the applications themselves) to the
-    `Windows taskbar` or an application's `Jumplist`.
+  - custom entries in `*.customDestinations-ms` files, defined by the
+    applications themselves (through the `ICustomDestinationList` API), such
+    as custom categories of items (for example, the recently closed tabs of
+    web browsers) and tasks (common actions of the application, such as
+    composing a new email message).
 
 The `AutomaticDestinations` and `CustomDestinations` `JumpLists` information of
 each application is thus stored in two separate files of different formats:
@@ -146,3 +150,7 @@ JLECmd.exe [-q --csv <CSV_DIRECTORY_OUTPUT>] -d <C:\Users\<USERNAME>\AppData\Roa
   - [ZEROFOX - MARI DEGRAZIA - Remote Desktop Application vs MSTSC Forensics: The RDP Artifacts You Might Be Missing](https://www.zerofox.com/blog/remote-desktop-application-vs-mstsc-forensics-the-rdp-artifacts-you-might-be-missing/#jump-list-entries)
 
   - [Windows 10 Jump List and Link File Artifacts - Saved, Copied and Moved](https://dfir.pubpub.org/pub/wfuxlu9v/release/1)
+
+  - [libyal - Jump lists format](https://github.com/libyal/dtformats/blob/main/documentation/Jump%20lists%20format.asciidoc)
+
+  - [Microsoft - ICustomDestinationList interface (shobjidl_core.h)](https://learn.microsoft.com/en-us/windows/win32/api/shobjidl_core/nn-shobjidl_core-icustomdestinationlist)
